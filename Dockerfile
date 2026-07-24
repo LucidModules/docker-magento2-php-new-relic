@@ -1,5 +1,5 @@
-ARG PHP_VERSION=8.3.21
-ARG NEW_RELIC_VERSION=11.9.0.23
+ARG PHP_VERSION=8.4.23
+ARG NEW_RELIC_VERSION=12.8.0.37
 
 FROM php:${PHP_VERSION}-fpm
 
@@ -26,7 +26,6 @@ RUN apt update -y \
         intl \
         mbstring \
         sodium \
-        opcache \
         pdo_mysql \
         soap \
         simplexml \
